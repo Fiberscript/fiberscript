@@ -1,2 +1,2 @@
-let math = 10
+let math int = 10
 println(math)

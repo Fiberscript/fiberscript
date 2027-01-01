@@ -80,3 +80,7 @@ func run(path string) {
 		fmt.Println(value)
 	}
 }
+
+func help() {
+	fmt.Println(``)
+}
